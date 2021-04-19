@@ -1,0 +1,1 @@
+Knowledge4COVID-19 KG can also be accessed and traversed via a SPARQL endpoint. We have also provided an endpoint including RML mapping rules and the Knowledge4COVID-19 unified schema as a resource so the users can easily traverse the rules and the schema to create their own queries. 
