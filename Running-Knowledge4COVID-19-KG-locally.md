@@ -1,4 +1,4 @@
-Knowledge4COVID-19 KG can be run locally by downloading the [data file](https://tib.eu/cloud/s/WYaScFrSx27P7QC)
+Knowledge4COVID-19 KG workflow can be run locally by downloading the [data file](https://tib.eu/cloud/s/WYaScFrSx27P7QC)
 
 After extracting the data, run the following docker command 
 
