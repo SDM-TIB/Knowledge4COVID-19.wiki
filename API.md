@@ -1,6 +1,12 @@
 Knowledge4COVID-19 KG can also be explored using our [exploration API](https://github.com/SDM-TIB/Knowledge4COVID-19/tree/main/Exploration-API). To access the exploration API as a docker image:
 
 ```
+docker run -d --name covid19_exploration_api -p 18873:5000 -e ENDPOINT='https://labs.tib.eu/sdm/covid19kg/sparql' sdmtib/covid19_exploration:1.0
+```
+
+
+To build your own docker image using our source code:
+```
 FROM ubuntu:18.04
 WORKDIR /covid19exp
 ADD . /covid19exp
