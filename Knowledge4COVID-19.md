@@ -1,0 +1,1 @@
+Knowledge4COVID-19 is a resource which transforms COVID-19 related data into a knowledge graph (KG).
