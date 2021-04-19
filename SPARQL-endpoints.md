@@ -1,2 +1,4 @@
-* Knowledge4COVID-19 KG can also be accessed and traversed via the [SPARQL endpoint](https://labs.tib.eu/sdm/covid19kg/sparql). 
-* RML mapping rules and the Knowledge4COVID-19 unified schema are also provided in a [SPARQL endpoint](https://labs.tib.eu/sdm/covid19kg-mappings/sparql) so the users can easily familiarize themselves with the rules and the schema based on which the KG is created; this helps the users to create and run their own queries based on their requirements. 
+For the user who would like to explore the Knowledge4COVID-19 KG further more and traverse it using their own queries, we provide two SPARQL endpoints:
+
+1. [Knowledge4COVID-19 Knowledge Graph] (https://labs.tib.eu/sdm/covid19kg/sparql). 
+2. [Mapping rules and the Knowledge4COVID-19 unified schema] (SPARQL endpoint](https://labs.tib.eu/sdm/covid19kg-mappings/sparql) includes Knowledge4COVID-19 [unified schema] (https://github.com/SDM-TIB/Knowledge4COVID-19/tree/main/KGC-DIS/CSV2RDF-RMLMappingRules) and [RML mapping rules] (https://github.com/SDM-TIB/Knowledge4COVID-19/blob/main/KGC-DIS/K4Covid-19UnifiedSchema.ttl) so the users can easily familiarize themselves with the rules and the schema based on which the KG is created; this helps the users to create and run their own queries based on their requirements. 
