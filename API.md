@@ -1,4 +1,4 @@
-Knowledge4COVID-19 KG can also be explored using our [API](https://github.com/SDM-TIB/Knowledge4COVID-19/tree/main/Exploration-API):
+Knowledge4COVID-19 KG can also be explored using our [exploration API](https://github.com/SDM-TIB/Knowledge4COVID-19/tree/main/Exploration-API):
 
 # 1) Get Publication related to Drugs
 
