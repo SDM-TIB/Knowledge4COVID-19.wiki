@@ -1,6 +1,6 @@
 # CORD-19 Processing Details
 
-## COVID-19 Open Research Dataset (CORD-19) [LINK](https://ai2-semanticscholar-cord-19.s3-us-west-2.amazonaws.com/historical_releases.html) to the CORD-19 dataset
+## [COVID-19 Open Research Dataset (CORD-19)](https://ai2-semanticscholar-cord-19.s3-us-west-2.amazonaws.com/historical_releases.html)
 
 Version 1 (at the time of Hackathon) :
 Metamap 2018 was used. 7 semantic types were extracted. 
@@ -30,7 +30,7 @@ semrep -A -N -n -S -F -Z 2020AA
      F: full_fielded_output
      Z 2020AA: use 2020AA data
 
-We used Semrep processed CORD-19 release dated 02/15/2021. LINK to the dataset 
+We used [Semrep processed CORD-19 release dated 02/15/2021](https://ii.nlm.nih.gov/SemRep_SemMedDB_SKR/COVID-19/index.shtml).
 Number of publications processed: 97,441
 
 ***
