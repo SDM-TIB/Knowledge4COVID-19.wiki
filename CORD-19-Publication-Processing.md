@@ -1,6 +1,6 @@
 # CORD-19 Processing Details
 
-## COVID-19 Open Research Dataset [(CORD-19)](https://ai2-semanticscholar-cord-19.s3-us-west-2.amazonaws.com/historical_releases.html)
+## COVID-19 Open Research Dataset [CORD-19](https://ai2-semanticscholar-cord-19.s3-us-west-2.amazonaws.com/historical_releases.html))
 
 Version 1 (at the time of Hackathon) :
 Metamap 2018 was used. 7 semantic types were extracted. 
