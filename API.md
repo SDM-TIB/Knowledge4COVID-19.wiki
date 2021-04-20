@@ -18,7 +18,7 @@ EXPOSE 5000
 CMD python3 ./api.py
 ```
 
-The API can be also accessed via POST request
+The API can also be accessed via POST request
 # 1) Get Publication related to Drugs
 
 ```
